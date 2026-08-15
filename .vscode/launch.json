@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "fm1",
+            "request": "launch",
+            "mainClass": "fm1",
+            "projectName": "java_bfd90f5d"
+        },
+        {
+            "type": "java",
             "name": "nl4",
             "request": "launch",
             "mainClass": "nl4",
