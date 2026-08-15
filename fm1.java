@@ -1,17 +1,18 @@
 import java.util.*;
 public class fm1{
     public static void main(){
+        try(Scanner s = new Scanner(System.in)){
         System.out.print("Enter first num : ");
-        Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
+        int a = s.nextInt();
         System.out.print("Enter second num : ");
-        int b = sc.nextInt();
+        int b = s.nextInt();
         System.out.print("Enter third num : ");
-        int c = sc.nextInt();
-        System.out.println("The avg is " + avg);
-        sc.close();
+        int c = s.nextInt();
+        System.out.println("The avg is "+ avg(a ,b ,c ));
+        s.close();
+        }
     }
-    public static void avg(int a , int b, int c) {
-        return (a+b+c)/3;
+    public static int avg(int a , int b, int c) {
+        return (a + b + c) / 3;
     }
 }
