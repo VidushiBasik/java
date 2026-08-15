@@ -1,7 +1,7 @@
 import java.util.*;
 public class nl4{
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
+        try(Scanner sc = new Scanner(System.in)){
         System.out.print("Enter the number of lines you want to print : ");
         int n = sc.nextInt();
         for(int i=1;i<=n;i++){
@@ -9,6 +9,7 @@ public class nl4{
                 System.out.print(j+2);
             }
             System.out.println();
+        }
         }
     }
 }
