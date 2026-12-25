@@ -1,6 +1,9 @@
 public class dec{
     public static void main(String args[]){
-        byte b = 8;
-        System.out.println(b);
+        int a = 1;
+        int b = 2;
+        int sum = a+b;
+        System.out.println("Sum is "sum);
     }
 }
+
