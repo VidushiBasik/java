@@ -3,6 +3,6 @@ public class dec{
         int a = 5;
         int b = 10;
         int c = 2*(a+b);
-        System.out.print("Area of rectangle is ",c);
+        System.out.println("Area of rectangle is ",c);
     }
 }
