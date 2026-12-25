@@ -1,8 +1,8 @@
 public class An{
-    public static void main(string args[]){
-        system.out.println("****");
-        system.out.println("***");
-        system.out.println("**");
-        system.out.println("*");
+    public static void main(String args[]){
+        System.out.println("****");
+        System.out.println("***");
+        System.out.println("**");
+        System.out.println("*");
     }
 }
