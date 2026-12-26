@@ -5,6 +5,6 @@ public class dec{
         int a =sc.nextInt();
         int b = sc.nextInt();
         int sum = a+b;
-        System.out.println("Sum is "+sum);
+        System.out.println(sum);
     }
 }
