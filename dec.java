@@ -1,7 +1,7 @@
 public class dec{
     public static void main(String args[]){
         // for sum taking input 
-        Scanner sc = new scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         int a =sc.nextInt();
         int b = sc.nextInt();
         int sum = a+b;
