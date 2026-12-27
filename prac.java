@@ -1,7 +1,8 @@
+// Average of 3 input numbers 
+
 /*import java.util.*;
 public class prac{
     public static void main(String args[]){
-        // ques 1 - to find the average of 3 input numbers 
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the first number ");
         int a = sc.nextInt();
@@ -14,6 +15,10 @@ public class prac{
     }
 }
 */
+
+/*
+// Area of Square
+
 import java.util.*;
 public class prac{
     public static void main(String args[]){
@@ -22,5 +27,20 @@ public class prac{
         int side = sc.nextInt();
         int area = side*side;
         System.out.println("Area of Square is "+area);        
+    }
+}
+*/
+
+// Cost of products
+
+import java.util.*;
+public class prac{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        float pen = sc.nextFloat();
+        float pencil = sc.nextFloat();
+        float eraser = sc.nextFloat();
+        Float Total = (pen + pencil + eraser);
+        System.out.println("Total bill = ");
     }
 }
