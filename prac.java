@@ -41,7 +41,7 @@ public class prac{
         float pencil = sc.nextFloat();
         float eraser = sc.nextFloat();
         Float total = (pen + pencil + eraser);
-        Float gst = (total *0.18f)+total
+        Float gst = ((total *0.18f)+total);
         System.out.println("Total bill = "+gst);
     }
 }
