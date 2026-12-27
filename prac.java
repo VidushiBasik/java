@@ -40,7 +40,8 @@ public class prac{
         float pen = sc.nextFloat();
         float pencil = sc.nextFloat();
         float eraser = sc.nextFloat();
-        Float Total = (pen + pencil + eraser);
-        System.out.println("Total bill = ");
+        Float total = (pen + pencil + eraser);
+        Float gst = (total *0.18f)+total
+        System.out.println("Total bill = "+gst);
     }
 }
