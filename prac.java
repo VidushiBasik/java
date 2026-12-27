@@ -5,7 +5,7 @@ public class prac{
         int a = sc.nextInt();
         int b = sc.nextInt();
         int c = sc.nextInt();
-        int avg = (a+b+c)/3
+        int avg = (a+b+c)/3;
         System.out.print("Average is "+avg);
     }
 }
