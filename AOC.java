@@ -4,6 +4,6 @@ public class AOC{
         Scanner s = new Scanner(Syetm.in);
         int a = s.next();
         float b = a ;
-        System.out.print(a)
+        System.out.print(a);
     }
 }
