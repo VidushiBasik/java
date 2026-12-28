@@ -1,3 +1,4 @@
+/*
 import java.util.*;
 public class op{
     public static void main(String args[]){
@@ -9,5 +10,16 @@ public class op{
         int e = sc.nextInt();
         int exp = (a + b - c * d / e);
         System.out.println("The answer is = "+exp);
+    }
+}
+*/
+
+import java.util.*;
+public class op{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = a++;
+        System.out.print("Value of a is "+a+"Value of b is "+b);
     }
 }
