@@ -39,7 +39,7 @@ public class op{
 public class op{
     public static void main(String[] args) {
         int a = 5;
-        int a*=5;
+        a*=5;
         System.out.print(a);
     }
 }
