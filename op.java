@@ -36,9 +36,11 @@ public class op{
     }
 }
 */
+import java.util.*;
 public class op{
     public static void main(String[] args) {
-        int a = 5;
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
         a*=5;
         System.out.print(a);
     }
