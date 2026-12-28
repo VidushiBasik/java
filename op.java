@@ -18,8 +18,9 @@ import java.util.*;
 public class op{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of a = ");
         int a = sc.nextInt();
         int b = a++;
-        System.out.print("Value of a is "+a+"Value of b is "+b);
+        System.out.print("Value of a is "+a+" Value of b is "+b);
     }
 }
