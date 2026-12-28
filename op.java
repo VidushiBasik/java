@@ -13,7 +13,7 @@ public class op{
     }
 }
 */
-
+/*
 import java.util.*;
 public class op{
     public static void main(String args[]){
@@ -22,5 +22,15 @@ public class op{
         int a = sc.nextInt();
         int b = ++a;
         System.out.print("Value of a is "+a+" Value of b is "+b);
+    }
+}
+*/
+import java.util.*;
+public class op{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        System.out.print((a==b));
     }
 }
