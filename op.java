@@ -25,6 +25,7 @@ public class op{
     }
 }
 */
+/*
 import java.util.*;
 public class op{
     public static void main(String args[]){
@@ -32,5 +33,13 @@ public class op{
         int a = sc.nextInt();
         int b = sc.nextInt();
         System.out.print((a>=b));
+    }
+}
+*/
+public class op{
+    public static void main(String[] args) {
+        int a = 5;
+        int a*=5;
+        System.out.print(a);
     }
 }
