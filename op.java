@@ -20,7 +20,7 @@ public class op{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the value of a = ");
         int a = sc.nextInt();
-        int b = a++;
+        int b = ++a;
         System.out.print("Value of a is "+a+" Value of b is "+b);
     }
 }
