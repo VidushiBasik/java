@@ -46,7 +46,7 @@ public class cs{
 }
 }
 */
-
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -59,6 +59,23 @@ public class cs{
             System.out.print("You are a teenagare.");
         }else{
             System.out.print("You are a child.");
+        }
+    }
+}
+*/
+
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter your income : ");
+        Float income = sc.nextFloat();
+        if(income<500000){
+            System.out.print("You have to give 0% tax.");
+        }else if(income>500000 && income<100000){
+            System.out.print("You have to give 20% tax.");
+        }else{
+            System.out.print("You have to give 30% tax.");
         }
     }
 }
