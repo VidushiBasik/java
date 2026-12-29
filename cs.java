@@ -93,7 +93,7 @@ public class cs{
         int c = sc.nextInt();
         if(a>b && a>c){
             System.out.print("A is the greatest number.");
-        }else if(b>a && c>a){
+        }else if(b>a && b>c){
             System.out.print("B is the greatest number.");
         }else{
         System.out.print("B is the greatest number.");
