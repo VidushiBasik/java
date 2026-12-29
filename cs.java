@@ -80,7 +80,7 @@ public class cs{
     }
 }
 */
-
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -97,6 +97,16 @@ public class cs{
             System.out.print("B is the greatest number.");
         }else{
         System.out.print("C is the greatest number.");
-        }
+}
+}
+}
+*/
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number : ");
+        int num = sx.nextInt();
+        String type =((num%2)==0)?"even":"odd";
     }
 }
