@@ -45,12 +45,12 @@ public class lp{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the last nn : ");
         int n = sc.nextInt();
-        int m = 1;
+        int i = 1;
         int sum = 0;
-        while(m<=n){
+        while(i<=n){
             System.out.print(sum);
-            sum=sum+m;
-            m++;
+            sum=sum+i;
+            i++;
         }
     }
 }
