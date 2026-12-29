@@ -7,7 +7,7 @@ public class cs{
             System.out.print("You are an adult.");
         }
         else{
-            System.out.print("You are not an adult.")
+            System.out.print("You are not an adult.");
         }
     }
 }
