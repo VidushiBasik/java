@@ -5,7 +5,7 @@ public class lp{
         System.out.print("Enter the start value : ");
         int a= sc.nextInt();
         int num = 100;
-        while(num>a){
+        while(num>=a){
             System.out.println(a);
             a++;
         }
