@@ -72,7 +72,7 @@ public class cs{
         int income = sc.nextInt();
         if(income<500000){
             System.out.print("You have to give 0% tax.");
-        }else if(income>=500000 && income<=100000){
+        }else if(income>=500000 && income<=1000000){
             System.out.print("You have to give 20% tax.");
         }else{
             System.out.print("You have to give 30% tax.");
