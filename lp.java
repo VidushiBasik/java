@@ -23,7 +23,7 @@ public class lp{
     }
 }
 */
-
+/*
 import java.util.*;
 public class lp{
     public static void main(String args[]){
@@ -34,6 +34,22 @@ public class lp{
         while(m<=n){
             System.out.print(m+" ");
             m++;
+        }
+    }
+}
+*/
+
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number till which we have to perform addition.");
+        int m = 1;
+        int n = sc.nextInt();
+        while(m<=n){
+            System.out.print(m+o);
+            int o = m++;
+
         }
     }
 }
