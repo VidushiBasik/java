@@ -7,6 +7,6 @@ public class lp{
         while(100>=a){
             System.out.println(a);
             a++;
-        }System.out.println("Printed number "+ a + " to 100.");
+        }System.out.println("Printed number till 100.");
     }
 }
