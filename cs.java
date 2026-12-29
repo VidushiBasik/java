@@ -137,7 +137,7 @@ public class cs{
             case 2: System.out.print("Yellow");
             case 3: System.out.print("Blue");
             case 4: System.out.print("Green");
-            default: System.out.print("You chose no house of the school.Try again.");
+            default: System.out.print(" Welcome to your new house.");
         }
     }
 }
