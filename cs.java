@@ -125,7 +125,7 @@ public class cs{
     }
 }
 */
-
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -142,6 +142,29 @@ public class cs{
             case 4: System.out.println("Green");
             break;
             default: System.out.println(" Try again !");
+        }
+    }
+}
+*/
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of a : ");
+        int a = sc.nextInt();
+        System.out.print("Enter the value of b : ");
+        int b = sc.nextInt();
+        char operator = sc.next().charAt(0);
+        switch(operator){
+            case'+' : System.out.println(a+b);
+            break;
+            case'-' : System.out.println(a-b);
+            break;
+            case'*' : System.out.println(a*b);
+            break;
+            case'/' : System.out.println(a/b);
+            break;
+            default: System.out.print("Error !");
         }
     }
 }
