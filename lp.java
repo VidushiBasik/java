@@ -44,12 +44,13 @@ public class lp{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number till which we have to perform addition.");
-        int m = 1;
         int n = sc.nextInt();
+        int m = 1;
+        int sum = 0;
         while(m<=n){
-            System.out.print(m+o);
-            int o = m++;
-
+            System.out.print(sum);
+            sum=sum+m;
+            m++;
         }
     }
 }
