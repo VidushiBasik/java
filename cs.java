@@ -137,7 +137,7 @@ public class cs{
             case 2: System.out.print("Yellow");
             case 3: System.out.print("Blue");
             case 4: System.out.print("Green");
-            default: System.out.print(" Welcome to your new house.");
+            default: System.out.println(" Welcome to your new house.");
         }
     }
 }
