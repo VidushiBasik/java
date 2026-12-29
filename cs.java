@@ -154,8 +154,8 @@ public class cs{
         int a = sc.nextInt();
         System.out.print("Enter the value of b : ");
         int b = sc.nextInt();
-        char operator = sc.next().charAt(0);
         System.out.println("Enter the operation you want to perform : ");
+        char operator = sc.next().charAt(0);
         switch(operator){
             case'+' : System.out.println(a+b);
             break;
