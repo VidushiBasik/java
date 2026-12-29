@@ -141,7 +141,7 @@ public class cs{
             break;
             case 4: System.out.println("Green");
             break;
-            default: System.out.println(" Welcome to your new house.");
+            default: System.out.println(" Try again !");
         }
     }
 }
