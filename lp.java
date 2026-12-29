@@ -38,7 +38,7 @@ public class lp{
     }
 }
 */
-
+/*
 import java.util.*;
 public class lp{
     public static void main(String args[]){
@@ -53,3 +53,17 @@ public class lp{
         }System.out.print(sum);
     }
 }
+*/
+
+ import java.util.*;
+ public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of last digit : ");
+        int a = sc.nextInt();
+        int b;
+        for(b=0;a<=b;b++){
+            System.out.print(b);
+        }
+    }
+ }
