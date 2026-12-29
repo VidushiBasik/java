@@ -96,7 +96,7 @@ public class cs{
         }else if(b>a && b>c){
             System.out.print("B is the greatest number.");
         }else{
-        System.out.print("B is the greatest number.");
+        System.out.print("C is the greatest number.");
         }
     }
 }
