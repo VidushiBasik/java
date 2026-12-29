@@ -120,7 +120,7 @@ public class cs{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number : ");
         int num = sc.nextInt();
-        String result = (num>33)? "Pass":"Fail";
+        String result = (num>=33)? "Pass":"Fail";
         System.out.print(result);
     }
 }
