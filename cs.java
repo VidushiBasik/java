@@ -107,7 +107,7 @@ public class cs{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number : ");
         int num = sc.nextInt();
-        String type =((num%2)==0)?"even":"odd";
+        String type =((num%2)==0)?"number is even":"number is odd";
         System.out.print(type);
     }
 }
