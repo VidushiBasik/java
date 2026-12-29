@@ -4,8 +4,7 @@ public class lp{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the start value : ");
         int a= sc.nextInt();
-        int num = 100;
-        while(num>=a){
+        while(100>=a){
             System.out.println(a);
             a++;
         }
