@@ -62,7 +62,7 @@ public class lp{
         System.out.print("Enter the value of last digit : ");
         int a = sc.nextInt();
         int b;
-        for(b=0;a<=b;b++){
+        for(b=0;a>=b;b++){
             System.out.print(b);
         }
     }
