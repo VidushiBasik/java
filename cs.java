@@ -55,7 +55,7 @@ public class cs{
         int a = sc.nextInt();
         if(a>18){
             System.out.print("You are an adult.");
-        }else if(12<a){
+        }else if(12<a && a>18){
             System.out.print("You are a teenagare.");
         }else{
             System.out.print("You are a child.");
