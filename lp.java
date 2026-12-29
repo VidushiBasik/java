@@ -63,7 +63,7 @@ public class lp{
         int a = sc.nextInt();
         int b;
         for(b=0;a>=b;b++){
-            System.out.print(b);
+            System.out.print(b+" ");
         }
     }
  }
