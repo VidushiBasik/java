@@ -54,9 +54,9 @@ public class lp{
     }
 }
 */
-
- import java.util.*;
- public class lp{
+/*
+import java.util.*;
+public class lp{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the value of last digit : ");
@@ -66,4 +66,17 @@ public class lp{
             System.out.print(b+" ");
         }
     }
- }
+}
+*/
+
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int j = sc.nextInt();
+        int i;
+        for(i=0;i<=j;i++){
+            System.out.print(i);
+        }
+    }
+}
