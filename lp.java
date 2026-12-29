@@ -50,6 +50,6 @@ public class lp{
         while(i<=n){
             sum=sum+i;
             i++;
-        }
+        }System.out.print(sum);
     }
 }
