@@ -53,7 +53,7 @@ public class cs{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter your age : ");
         int a = sc.nextInt();
-        if(a>18){
+        if(a>=18){
             System.out.print("You are an adult.");
         }else if(12<a && a>18){
             System.out.print("You are a teenagare.");
