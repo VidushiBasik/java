@@ -14,7 +14,7 @@ public class cs{
 }
 }
 */
-
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -25,9 +25,21 @@ public class cs{
         int b = sc.nextInt();
         if(a<b){
             System.out.print("B is greater than A.");
-        }
-        else{
+        }else{
             System.out.print("A is greater than B.");
-        }
-    }    
+    }
+}    
+}
+*/
+
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the number : ");
+    }if(a%2==0){
+        System.out.print("Number is even.");
+    }else{
+        System.out.print("Number is odd.");
+    }
 }
