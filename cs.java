@@ -106,7 +106,7 @@ public class cs{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the number : ");
-        int num = sx.nextInt();
+        int num = sc.nextInt();
         String type =((num%2)==0)?"even":"odd";
     }
 }
