@@ -31,7 +31,7 @@ public class lp{
         System.out.print("Enter the range number ending : ");
         int n = sc.nextInt();
         int m = 1;
-        while(m<=n){
+        while(m>=n){
             System.out.print(n);
             n++;
         }
