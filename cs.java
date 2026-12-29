@@ -101,6 +101,7 @@ public class cs{
 }
 }
 */
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -109,5 +110,16 @@ public class cs{
         int num = sc.nextInt();
         String type =((num%2)==0)?"Number is even":"Number is odd";
         System.out.print(type);
+    }
+}
+*/
+
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number : ");
+        int num = sc.nextInt();
+        Result = (num>33)? "Pass":"Fail";
     }
 }
