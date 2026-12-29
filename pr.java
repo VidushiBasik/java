@@ -7,6 +7,6 @@ public class pr{
         if(num>=0){
             System.out.print("Number is positive.");
         }else{
-        System.out.print("Number is positive.");}
+        System.out.print("Number is negative.");}
     }
 }
