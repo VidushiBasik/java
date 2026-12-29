@@ -108,5 +108,6 @@ public class cs{
         System.out.print("Enter the number : ");
         int num = sc.nextInt();
         String type =((num%2)==0)?"even":"odd";
+        System.out.print(type);
     }
 }
