@@ -121,6 +121,6 @@ public class cs{
         System.out.print("Enter the number : ");
         int num = sc.nextInt();
         String result = (num>33)? "Pass":"Fail";
-        System.out.print(type);
+        System.out.print(result);
     }
 }
