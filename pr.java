@@ -20,8 +20,8 @@ public class pr{
         System.out.print("Enter you temperature in F : ")
         double temp = sc.nextDouble();
         if(temp>98.0){
-            System.out.print("You have fever.")
+            System.out.print("You have fever.");
         }else{
-        System.out.print("You have fever.")}
+        System.out.print("You don't have fever.");}
     }
 }
