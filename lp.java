@@ -48,7 +48,6 @@ public class lp{
         int i = 1;
         int sum = 0;
         while(i<=n){
-            System.out.print(sum);
             sum=sum+i;
             i++;
         }
