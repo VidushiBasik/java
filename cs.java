@@ -39,9 +39,9 @@ public class cs{
         System.out.print("Enter the number : ");
         int a = sc.nextInt();
     if(a%2==0){
-        System.out.print(a+" is even.");
+        System.out.print(a+" is even number.");
     }else{
-        System.out.print(a+" is odd.");
+        System.out.print(a+" is odd number.");
     }
 }
 }
