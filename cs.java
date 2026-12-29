@@ -69,7 +69,7 @@ public class cs{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter your income : ");
-        Float income = sc.nextFloat();
+        Int income = sc.nextInt();
         if(income<500000){
             System.out.print("You have to give 0% tax.");
         }else if(income>=500000 && income<=100000){
