@@ -1,3 +1,4 @@
+/*
 import java.util.*;
 public class lp{
     public static void main(String args[]){
@@ -8,5 +9,16 @@ public class lp{
             System.out.println(a);
             a++;
         }System.out.println("Printed number till 100.");
+    }
+}
+*/
+
+public class lp{
+    public static void main(String args[]){
+        int a = 1;
+        while(a<=10){
+            System.out.print(a);
+            a++;
+        }
     }
 }
