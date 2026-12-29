@@ -113,7 +113,7 @@ public class cs{
     }
 }
 */
-
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -122,5 +122,22 @@ public class cs{
         int num = sc.nextInt();
         String result = (num>=33)? "Pass":"Fail";
         System.out.print(result);
+    }
+}
+*/
+
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number between 1 to 4 : ");
+        int num = sc.nextInt();
+        switch(num){
+            case 1: System.out.print("Red");
+            case 2: System.out.print("Yellow");
+            case 3: System.out.print("Blue");
+            case 4: System.out.print("Green");
+            default: System.out.print("You chose no house of the school.Try again.");
+        }
     }
 }
