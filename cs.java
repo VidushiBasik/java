@@ -63,7 +63,7 @@ public class cs{
     }
 }
 */
-
+/*
 import java.util.*;
 public class cs{
     public static void main(String args[]){
@@ -76,6 +76,27 @@ public class cs{
             System.out.print("You have to give 20% tax.");
         }else{
             System.out.print("You have to give 30% tax.");
+        }
+    }
+}
+*/
+
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of A : ");
+        int a = sc.nextInt();
+        System.out.print("Enter the value of B : ");
+        int b = sc.nextInt();
+        System.out.print("Enter the value of C : ");
+        int c = sc.nextInt();
+        if(a>b && a>c){
+            System.out.print("A is the greatest number.");
+        }else if(b>a && c>a){
+            System.out.print("B is the greatest number.");
+        }else{
+        System.out.print("B is the greatest number.");
         }
     }
 }
