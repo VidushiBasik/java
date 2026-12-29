@@ -73,10 +73,13 @@ import java.util.*;
 public class lp{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
-        int j = sc.nextInt();
+        int n = sc.nextInt();
         int i;
-        for(i=0;i<=j;i++){
+        int j;
+        for(i=0;i<=n;i++){
+            for(j=0;j<=n;j++){
             System.out.print(i);
+            }
         }
     }
 }
