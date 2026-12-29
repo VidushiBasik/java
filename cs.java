@@ -133,10 +133,10 @@ public class cs{
         System.out.print("Enter a number between 1 to 4 : ");
         int num = sc.nextInt();
         switch(num){
-            case 1: System.out.print("Red");
-            case 2: System.out.print("Yellow");
-            case 3: System.out.print("Blue");
-            case 4: System.out.print("Green");
+            case 1: System.out.println("Red");
+            case 2: System.out.println("Yellow");
+            case 3: System.out.println("Blue");
+            case 4: System.out.println("Green");
             default: System.out.println(" Welcome to your new house.");
         }
     }
