@@ -1,0 +1,13 @@
+import java.util.*;
+public class cs{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a>=18){
+            System.out.print("You are an adult.");
+        }
+        else{
+            System.out.print("You are not an adult.")
+        }
+    }
+}
