@@ -77,13 +77,27 @@ public class lp{
     }
 }
 */
-
+/*
 public class lp{
     public static void main(String args[]){
         int i = 1;
         while(i<=3){
             System.out.println("* * *");
             i++;
+        }
+    }
+}
+*/
+
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        while(n>0){
+        int last = n%10;
+        System.out.print(last + " ");
+        n = n/10;
         }
     }
 }
