@@ -10,6 +10,6 @@ public class pop{
             }else{
                 System.out.print("Odd Row : "+n);
             }
-        }while(true)
+        }while(true);
     }
 }
