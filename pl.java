@@ -45,7 +45,7 @@ public class pl{
         int num = sc.nextInt();
         for(int i = 1;i<=10;i++){
             int mul=1;
-            i*=mul;
+            mul=num*i;
             System.out.println(num+" * "+i+" = "+mul);
         }
     }
