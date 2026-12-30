@@ -44,8 +44,9 @@ public class pl{
         Scanner sc = new Scanner(System.in);
         int num = sc.nextInt();
         for(int i = 1;i<=10;i++){
-            num*=i;
-            System.out.print("Table of "+num+" is : /n"+num);
+            int mul=1;
+            mul*=i;
+            System.out.print(num+" * "+i+" = "+mul);
         }
     }
 }
