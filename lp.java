@@ -171,6 +171,8 @@ public class lp{
             if(n%i==0){
                 isPrime = false;
             }
+        }
+        if (isPrime ==true){
             System.out.print(n + " ");
         }
     }
