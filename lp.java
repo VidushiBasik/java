@@ -121,10 +121,8 @@ public class lp{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
         int num = sc.nextInt();
-        for(num=1;num>=0;num++){
-            if(num%10==0){
-                break;
-            }
-        }System.out.print(num);
+        do{
+            System.out.print(num);
+        }while(num%10!=0);
     }
 }
