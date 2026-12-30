@@ -142,10 +142,10 @@ public class lp{
     }
 }
 */
-
+/*
 import java.util.*;
 public class lp{
-    public static void main(String args[]){
+    public static void main (String args[]){
         Scanner sc = new Scanner(System.in);
         do{
             System.out.print("Enter the number : ");
@@ -156,5 +156,20 @@ public class lp{
             System.out.println(num);
         } 
         while(true); 
+    }
+}
+*/
+
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i =2;i<=n-1;i++){
+            if(n%i==0){
+                continue;
+            }
+            System.out.print(n + " ");
+        }
     }
 }
