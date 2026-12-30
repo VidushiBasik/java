@@ -69,18 +69,10 @@ public class lp{
 }
 */
 
-import java.util.*;
 public class lp{
     public static void main(String args[]){
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
-        int i;
-        int j;
-        for(i=1;i<=n;i++){
-            System.out.print("*");
-            for(j=1;j<=n;j++){
-            System.out.println("*");
-            }
+        for(int i =1;i<=4;i++){
+            System.out.print("****");
         }
     }
 }
