@@ -15,7 +15,7 @@ public class pl{
             }else{
                 odd+=num;
             }
-        while(num>0);
         }
+        while(num>0);
     }
 }
