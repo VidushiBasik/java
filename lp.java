@@ -88,7 +88,7 @@ public class lp{
     }
 }
 */
-
+/*
 import java.util.*;
 public class lp{
     public static void main(String args[]){
@@ -101,5 +101,16 @@ public class lp{
             n = n/10;
         }
         System.out.print(rev);
+    }
+}
+*/
+
+public class lp{
+    public static void main(String args[]){
+        int l=1;
+        do{
+            System.out.print("Hello world !");
+            l++;
+        }while(l<=5);
     }
 }
