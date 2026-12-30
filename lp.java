@@ -173,7 +173,7 @@ public class lp{
             }
         }
         if (isPrime ==true){
-            System.out.print(n + " ");
+            System.out.print(n+" is a Prime number.");
         }
     }
 }
