@@ -77,9 +77,9 @@ public class lp{
         int i;
         int j;
         for(i=1;i<=n;i++){
-            System.out.print(i);
+            System.out.print("*");
             for(j=1;j<=n;j++){
-            System.out.print(j);
+            System.out.print("*");
             }
         }
     }
