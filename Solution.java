@@ -1,8 +1,13 @@
-public class Solution {
-public static void main(String[] args){
-for(int i=0; i<5; i++) {
-System.out.println("Hello");
-i+=2;
-}
-}
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        if(n%2==0){
+            System.out.print("Even Row : "+n);
+        }else{
+            System.out.print("Odd Row : "+n);
+        }
+        continue;
+    }
 }
