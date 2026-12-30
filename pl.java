@@ -1,3 +1,4 @@
+/*
 import java.util.*;
 public class pl{
     public static void main(String args[]){
@@ -9,7 +10,7 @@ public class pl{
         do{
             System.out.print("Enter the value : ");
             num = sc.nextInt();
-
+            
             if(num%2==0){
                 even+=num;
             }else{
@@ -19,5 +20,19 @@ public class pl{
         while(num>0);
         System.out.println("Even sum is "+even);
         System.out.println("Odd sum is "+odd);
+    }
+}
+*/
+
+import java.util.*;
+public class pl{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int fact = 1;
+        int num = sc.nextInt();
+        for(int i = 1; i<=num ;i++){
+            fact*=i;
+            System.out.print(fact);
+        }
     }
 }
