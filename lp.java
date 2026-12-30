@@ -115,7 +115,7 @@ public class lp{
     }
 }
 */
-
+/*
 import java.util.*;
 public class lp{
     public static void main(String args[]){
@@ -127,5 +127,18 @@ public class lp{
                 break;
             }
         }while(true);
+    }
+}
+*/
+
+public class lp{
+    public static void main(String args[]){
+        for(int i = 1; i<=5; i++){
+            if(i==3){
+                break;
+            }
+            System.out.print(i);
+            i++;
+        }
     }
 }
