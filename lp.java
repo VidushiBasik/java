@@ -153,7 +153,7 @@ public class lp{
             if(num%10==0){
                 continue;
             }
-            System.out.print(num+" ");
+            System.out.println(num+" ");
         } 
         while(true); 
     }
