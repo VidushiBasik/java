@@ -122,7 +122,7 @@ public class lp{
         Scanner sc = new Scanner(System.in);
         int num = sc.nextInt();
         for(num=1;num>=0;num++){
-            if(num%10===0){
+            if(num%10==0){
                 break;
             }
         }System.out.print(num);
