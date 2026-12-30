@@ -99,7 +99,7 @@ public class lp{
             int last = n%10;
             rev = (rev*10)+last;
             n = n/10;
-            System.out.print(rev);
         }
+        System.out.print(rev);
     }
 }
