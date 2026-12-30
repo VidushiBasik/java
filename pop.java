@@ -8,6 +8,5 @@ public class pop{
         }else{
             System.out.print("Odd Row : "+n);
         }
-        continue;
     }
 }
