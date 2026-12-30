@@ -104,7 +104,7 @@ public class lp{
     }
 }
 */
-
+/*
 public class lp{
     public static void main(String args[]){
         int l=1;
@@ -112,5 +112,19 @@ public class lp{
             System.out.println(l);
             l++;
         }while(l<=5);
+    }
+}
+*/
+
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        for(num=1;num>=0;num++){
+            if(num%10===0){
+                break;
+            }
+        }System.out.print(num);
     }
 }
