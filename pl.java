@@ -32,7 +32,7 @@ public class pl{
         int num = sc.nextInt();
         for(int i = 1; i<=num ;i++){
             fact*=i;
-            System.out.print(fact);
         }
+        System.out.print(fact);
     }
 }
