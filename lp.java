@@ -76,9 +76,9 @@ public class lp{
         int n = sc.nextInt();
         int i;
         int j;
-        for(i=0;i<=n;i++){
+        for(i=1;i<=n;i++){
             System.out.print(i);
-            for(j=0;j<=n;j++){
+            for(j=1;j<=n;j++){
             System.out.print(j);
             }
         }
