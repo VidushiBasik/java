@@ -137,7 +137,7 @@ public class lp{
             if(i==3){
                 break;
             }
-            System.out.print(i);
+            System.out.print(i+" ");
         }
     }
 }
