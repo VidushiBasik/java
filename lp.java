@@ -147,12 +147,14 @@ import java.util.*;
 public class lp{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
-        int num = sc.nextInt();
         do{
+            System.out.print("Enter the number : ");
+            int num = sc.nextInt();
             if(num%10==0){
                 continue;
             }
             System.out.print(num+" ");
-        }
+        } 
+        while(true); 
     }
 }
