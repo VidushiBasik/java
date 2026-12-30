@@ -17,7 +17,7 @@ public class pl{
             }
         }
         while(num>0);
-        System.out.println("Even sum is "+num);
-        System.out.println("Odd sum is "+num);
+        System.out.println("Even sum is "+even);
+        System.out.println("Odd sum is "+odd);
     }
 }
