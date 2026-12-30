@@ -12,8 +12,10 @@ public class pl{
 
             if(num%2==0){
                 even+=num;
+                System.out.print("Even sum is "+num);
             }else{
                 odd+=num;
+                System.out.print("Odd sum is "+num);
             }
         }
         while(num>0);
