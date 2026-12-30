@@ -120,10 +120,12 @@ import java.util.*;
 public class lp{
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
-        int num = sc.nextInt();
         do{
+            int num = sc.nextInt();
+            if(num%10==0){
+                break;
+            }
             System.out.print(num);
-            continue;
-        }while(num%10!=0);
+        }while(true);
     }
 }
