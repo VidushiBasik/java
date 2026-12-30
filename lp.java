@@ -130,7 +130,7 @@ public class lp{
     }
 }
 */
-
+/*
 public class lp{
     public static void main(String args[]){
         for(int i = 1; i<=10; i++){
@@ -138,6 +138,21 @@ public class lp{
                 continue;
             }
             System.out.print(i+" ");
+        }
+    }
+}
+*/
+
+import java.util.*;
+public class lp{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        do{
+            if(num%10==0){
+                continue;
+            }
+            System.out.print(num+" ");
         }
     }
 }
