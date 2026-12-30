@@ -23,7 +23,7 @@ public class pl{
     }
 }
 */
-
+/*
 import java.util.*;
 public class pl{
     public static void main(String args[]){
@@ -34,5 +34,18 @@ public class pl{
             fact*=i;
         }
         System.out.print("Factorial of " +num+" is "+fact);
+    }
+}
+*/
+
+import java.util.*;
+public class pl{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        for(int i = 1;i<=10;i++){
+            num*=i;
+            System.out.print("Table of "+num+" is : /n"+num);
+        }
     }
 }
