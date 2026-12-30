@@ -138,7 +138,6 @@ public class lp{
                 break;
             }
             System.out.print(i);
-            i++;
         }
     }
 }
