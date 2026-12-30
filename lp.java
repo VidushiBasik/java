@@ -126,7 +126,6 @@ public class lp{
             if(num%10==0){
                 break;
             }
-            System.out.print(num);
         }while(true);
     }
 }
