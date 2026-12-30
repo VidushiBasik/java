@@ -109,7 +109,7 @@ public class lp{
     public static void main(String args[]){
         int l=1;
         do{
-            System.out.print("Hello world !");
+            System.out.println("Hello world !");
             l++;
         }while(l<=5);
     }
