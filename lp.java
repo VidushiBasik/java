@@ -123,6 +123,7 @@ public class lp{
         int num = sc.nextInt();
         do{
             System.out.print(num);
+            continue;
         }while(num%10!=0);
     }
 }
