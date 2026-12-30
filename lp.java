@@ -174,6 +174,8 @@ public class lp{
         }
         if (isPrime ==true){
             System.out.print(n+" is a Prime number.");
+        }else{
+            System.out.print(n+" is not a Prime number.")
         }
     }
 }
