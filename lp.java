@@ -96,7 +96,9 @@ public class lp{
         int n = sc.nextInt();
         while(n>0){
         int last = n%10;
-        System.out.print(last + " ");
+        int rev = 0;
+        int rev = (rev*10)+last;
+        System.out.print(rev+ " ");
         n = n/10;
         }
     }
