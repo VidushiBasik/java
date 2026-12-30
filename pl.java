@@ -33,6 +33,6 @@ public class pl{
         for(int i = 1; i<=num ;i++){
             fact*=i;
         }
-        System.out.print("Factorial of "+n+" is "+fact);
+        System.out.print("Factorial of " +num+" is "+fact);
     }
 }
