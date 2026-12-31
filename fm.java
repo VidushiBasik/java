@@ -37,5 +37,6 @@ public class fm{
         int temp = a ;
         a = b;
         b = temp;
+        System.out.print(a +"and "+ b);
     }
 }
