@@ -11,6 +11,7 @@ public class fm{
         HelloWorld();
         }
 } */
+/*
 import java.util.*;
 public class fm{
     public static int CalSum(int a , int b){
@@ -25,6 +26,16 @@ public class fm{
         int b = sc.nextInt();
         int sum = CalSum(a,b);
         System.out.print("Sum is : " + sum);
-        //CalSum(a, b);
+    }
+}
+*/
+public class fm{
+    public static void main(String args[]){
+        int a = 5;
+        int b = 10;
+
+        int temp=a ;
+        a = b;
+        b = temp;
     }
 }
