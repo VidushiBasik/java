@@ -4,12 +4,9 @@ public class fm{
     }
     public static void Sum(){
         int a; int b;
-        System.out.print(a+b);
+        System.out.print();
     }
     public static void main(String args[]){
         HelloWorld();
-        int a = 3;
-        int b = 7;
-        Sum();
         }
 }
