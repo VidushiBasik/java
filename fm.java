@@ -63,7 +63,7 @@ public class fm{
         }return f;
     }
     public static void main(String args[]){
-        int factorial = fact(5);
+        int factorial = fact(4);
         System.out.print("Factorial is "+factorial);
         }
 }
