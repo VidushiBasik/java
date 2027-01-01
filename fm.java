@@ -54,15 +54,17 @@ public class fm{
     }
 }
 */
-
+import java.util.*;
 public class fm{
     public static int fact(int n){
+        System.out.print("Value of n : ");
+        int n = sc.nextInt();
         int f = 1;
         for(int i=1;i<=n;i++){
             f*=i;
         }return f;
     }
     public static void main(String args[]){
-        System.out.print("Factorial is "+fact(4));
+        System.out.print("Factorial is "+fact(n));
         }
 }
