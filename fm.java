@@ -48,6 +48,6 @@ public class fm{
         return product;
     }
     public static void main(String args[]){
-        Multiply(4,7);
+        Multiply(4,5);
     }
 }
