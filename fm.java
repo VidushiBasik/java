@@ -48,6 +48,7 @@ public class fm{
         return product;
     }
     public static void main(String args[]){
-        Multiply(4,5);
+        int product = Multiply(4,5);
+        System.out.print(product);
     }
 }
