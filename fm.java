@@ -86,6 +86,6 @@ public class fm{
         return bincof;
     }
     public static void main(String args[]){
-        System.out.println(bincof(33,22));
+        System.out.println(bincof(324,124));
     }
 }
