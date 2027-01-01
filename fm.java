@@ -29,14 +29,30 @@ public class fm{
     }
 }
 */
+/*
 public class fm{
     public static void main(String args[]){
         int a = 5;
         int b = 10;
-
+        
         int temp = a ;
         a = b;
         b = temp;
         System.out.print(a +" and "+ b);
+    }
+}
+*/
+
+import java.util.*;
+public class fm{
+    public static void Multiply(int a , int b){
+        System.out.print(a*b);
+        return;
+    }
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        Multiply(a,b);
     }
 }
