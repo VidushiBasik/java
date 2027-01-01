@@ -112,7 +112,7 @@ import java.util.*;
 public class fm{
     public static void Prime(){
         Scanner sc = new Scanner(System.in);
-        System.out.print("Enter the value od n :");
+        System.out.print("Enter the value of n :");
         int n = sc.nextInt();
         for(int i = 2;i<n;i++){
             if(i%n==0){
