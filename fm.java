@@ -42,19 +42,17 @@ public class fm{
     }
 }
 */
-
-import java.util.*;
 public class fm{
     public static void Multiply(int a , int b){
         System.out.print(a*b);
         return;
     }
     public static void main(String args[]){
-        Scanner sc = new Scanner(System.in);
+        /*Scanner sc = new Scanner(System.in);
         System.out.print("Enter the value of a : ");
         int a = sc.nextInt();
         System.out.print("Enter the value of b : ");
-        int b = sc.nextInt();
-        Multiply(a,b);
+        int b = sc.nextInt();*/
+        Multiply(3,5);
     }
 }
