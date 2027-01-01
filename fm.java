@@ -123,9 +123,10 @@ public class fm{
                         System.out.print("Not Prime");
                     }
                 }
-            }else{
+            }
+            else{
                 System.out.println("Prime");
-        }
+            }
         }
     }
     public static void main(String args[]){
