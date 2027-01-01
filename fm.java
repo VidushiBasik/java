@@ -43,9 +43,9 @@ public class fm{
 }
 */
 public class fm{
-    public static void Multiply(int a , int b){
+    public static int Multiply(int a , int b){
         System.out.print(a*b);
-        return;
+        return product;
     }
     public static void main(String args[]){
         /*Scanner sc = new Scanner(System.in);
