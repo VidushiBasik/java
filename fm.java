@@ -114,8 +114,11 @@ public class fm{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the value of n :");
         int n = sc.nextInt();
-        for(int i = 2;i<n;i++){
-            if(i%n==0){
+    if(n==2){
+        System.out.primt("Prime");
+    }
+        for(int i = 2;i<=n-1;i++){
+            if(i%n == 0){
                 System.out.print("Not Prime");
             }else{
                 System.out.println("Prime");
