@@ -44,15 +44,10 @@ public class fm{
 */
 public class fm{
     public static int Multiply(int a , int b){
-        System.out.print(a*b);
+        int product = a*b;
         return product;
     }
     public static void main(String args[]){
-        /*Scanner sc = new Scanner(System.in);
-        System.out.print("Enter the value of a : ");
-        int a = sc.nextInt();
-        System.out.print("Enter the value of b : ");
-        int b = sc.nextInt();*/
         Multiply(4,7);
     }
 }
