@@ -123,6 +123,7 @@ public class fm{
             for(int i = 2;i<=n-1;i++){
                 if(n%i == 0){
                     System.out.print("Not Prime");
+                    return;
                 }
             }
             System.out.print("Prime");
