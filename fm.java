@@ -58,6 +58,7 @@ import java.util.*;
 public class fm{
     public static int fact(int n){
         System.out.print("Value of n : ");
+        Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int f = 1;
         for(int i=1;i<=n;i++){
