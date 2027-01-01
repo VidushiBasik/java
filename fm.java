@@ -107,7 +107,7 @@ public class fm{
     }
 }
 */
-
+/*
 import java.util.*;
 public class fm{
     public static void Prime(){
@@ -121,13 +121,39 @@ public class fm{
             System.out.print("Prime");
         }else{
             for(int i = 2;i<=n-1;i++){
-                if(n%i == 0){
+        if(n%i == 0){
                     System.out.print("Not Prime");
                     return;
                 }
             }
             System.out.print("Prime");
+        }
+    }
+    public static void main(String args[]){
+        Prime();
+    }
+}
+*/
+import java.util.*;
+public class fm{
+    public static void Prime(){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value of n :");
+        int n = sc.nextInt();
+        if(n<2){
+            System.out.print("Cannot be determined !");
+        }
+        else if(n==2){
+            System.out.print("Prime");
+        }else{
+            for(int i = 2;i<= Math.sqrt(n);i++){
+        if(n%i == 0){
+                    System.out.print("Not Prime");
+                    return;
+                }
             }
+            System.out.print("Prime");
+        }
     }
     public static void main(String args[]){
         Prime();
