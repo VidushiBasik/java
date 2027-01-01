@@ -53,6 +53,6 @@ public class fm{
         int a = sc.nextInt();
         System.out.print("Enter the value of b : ");
         int b = sc.nextInt();*/
-        Multiply(3,5);
+        Multiply(4,7);
     }
 }
