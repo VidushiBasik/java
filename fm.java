@@ -42,6 +42,7 @@ public class fm{
     }
 }
 */
+/*
 public class fm{
     public static int Multiply(int a , int b){
         int product = a*b;
@@ -51,4 +52,18 @@ public class fm{
         int product = Multiply(20,5);
         System.out.print(product);
     }
+}
+*/
+
+public class fm{
+    public static int fact(int n){
+        int f = 1;
+        for(int i=1;i<n;i++){
+            f*=i;
+        }return f;
+    }
+    public static void main(String args[]){
+        int factorial = fact(7);
+        System.out.print("Factorial is "+factorial);
+        }
 }
