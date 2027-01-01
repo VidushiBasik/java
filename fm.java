@@ -115,7 +115,7 @@ public class fm{
         System.out.print("Enter the value of n :");
         int n = sc.nextInt();
     if(n==2){
-        System.out.primt("Prime");
+        System.out.print("Prime");
     }
         for(int i = 2;i<=n-1;i++){
             if(i%n == 0){
