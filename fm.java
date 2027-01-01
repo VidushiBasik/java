@@ -114,6 +114,9 @@ public class fm{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the value of n :");
         int n = sc.nextInt();
+        if(n<2){
+            System.out.print("Cannot be determined !");
+        }
     if(n==2){
         System.out.print("Prime");
     }
