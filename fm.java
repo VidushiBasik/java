@@ -91,7 +91,7 @@ public class fm{
     }
 }
 */
-
+/*
 public class fm{
     // funtion to calculate integer sum
     public static int sum(int a,int b){
@@ -100,8 +100,29 @@ public class fm{
     public static float sum(float a, float b){
         return(a+b);
     }
+    // function to calculate float sum
     public static void main(String args[]){
         System.out.println(sum(2,4));
         System.out.println(sum(1.2f,4.8f));
+    }
+}
+*/
+
+import java.util.*;
+public class fm{
+    public static void Prime(){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the value od n :");
+        int n = sc.nextInt();
+        for(int i = 2;i<n;i++){
+            if(i%n==0){
+                System.out.print("Not Prime");
+            }else{
+                System.out.println("Prime");
+            }
+        }
+    }
+    public static void main(String args[]){
+        Prime();
     }
 }
